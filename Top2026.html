@@ -8,11 +8,14 @@
       body {
         font-family: 'Avenir','Helvetica Neue','Helvetica','Arial','Hiragino Sans','Hiragino Kaku Gothic ProN','ヒラギノ角ゴ ProN W3','ヒラギノ角ゴシック',YuGothic,'Yu Gothic','メイリオ', Meiryo,'ＭＳ Ｐゴシック','MS PGothic',sans-serif;
         background-color: #f0f8ff;
-        margin-top:     10px;   /* 外側の余白(上側) */
-           margin-right:  20px;   /* 外側の余白(右側) */
-           margin-bottom: 50px;   /* 外側の余白(下側) */
-           margin-left:   20px;   /* 外側の余白(左側) */
-           padding: 0;    /* 内側の余白を消す(念のため) */
+        /*margin-top:     10px;   /* 外側の余白(上側) */
+           /*margin-right:  20px;   /* 外側の余白(右側) */
+           /*margin-bottom: 50px;   /* 外側の余白(下側) */
+           /*argin-left:   20px;   /* 外側の余白(左側) */
+           /*padding: 0;    /* 内側の余白を消す(念のため) */
+        max-width: 600px;      /* PCではこれ以上広がらない */
+        margin: 10px auto 50px; /* 上10px / 左右は自動で中央寄せ / 下50px */
+        padding: 0 16px;        /* 左右16pxの内側余白(スマホで端に張り付かない) */
       }
       h1 {
         position: relative;
