@@ -13,28 +13,13 @@
         padding: 0 16px;        /* 左右16pxの内側余白(スマホで端に張り付かない) */
       }
       h1 {
-        position: relative;
-        display: inline-block;
-        padding: 0 55px;
-        font-size: 22px; /* 見出し */
+        font-size: 22px;
         color: #0d3568;
+        border-bottom: double 5px #0d3568;
       }
-      h1:before, h1:after {
-        content: '';
-        position: absolute;
-        top: 50%;
-        display: inline-block;
-        width: 45px;
-        height: 1px;
-        background-color: #8b4513;
-      }
-      h1:before {
-        left:0;
-      }
-      h1:after {
-        right: 0;
-      }
-      p {margin-top:-0.5em;
+      p {
+        margin-top: 0;
+        margin-bottom: 0.5em;
       }
       a {
         color: #494949;
@@ -63,32 +48,6 @@
       .photo3 img {width: 49%}
       .photo4 img {width: 32%}
       .photo5 img {width: 24%}
-      .ribbon1 {
-        display: inline-block; /* ヘッダー */
-        position: relative;
-        height: 60px;/*高さ*/
-        line-height: 60px;/*高さ*/
-        text-align: center;
-        padding: 0 40px 0 18px;/*文字の左右の余白*/
-        font-size: 18px;/*文字サイズ*/
-        background: #ff8c00;/*背景色*/
-        color: #f0f8ff;/*文字色*/
-        box-sizing: border-box;
-      }
-      .ribbon1:after {
-        position: absolute;
-        content: '';
-        width: 0px;
-        height: 0px;
-        z-index: 1;
-      }
-      .ribbon1:after {
-        top: 0;
-        right: 0;
-        border-width: 30px 15px 30px 0px;
-        border-color: transparent #f0f8ff transparent transparent;
-        border-style: solid;
-      }
       ul, ol {
         background: #fbfaf5;/*背景色*/
         padding: 0.5em 0.5em 0.5em 2em;/*ボックス内の余白*/
@@ -98,29 +57,16 @@
         line-height: 1; /*文の行高*/
         padding: 0.5em 0; /*前後の文との余白*/
       }
-      .flex {
-        display: flex; /*横並び*/
-      }
-      .flex .image img {
-        width: 120%;
-        height: auto;
-      }
-      .flex .text {
-        margin: 0 0 0 0px;
-        padding: 0;
-      }
     </style>
   </head>
   <body>
     <p class="photo1">
       <img src="27Top_files/hitsuji3.png" alt="バナー">
     </p>
-  <div style="text-align:center">
-  <H1>おにゅー</H1>
-  </div>
-  <div class="flex">
-  <figure class="image"><img src="27new_files/kinga2.png" alt="元号"></figure> 
-</div>
+   <H1>おにゅー</H1>
+   <p class="photo2">
+     <img src="27new_files/kinga2.png" alt="元号">
+   </p>
     <br>
     <p class="p1">ダミーですよ</p>
     <br>
